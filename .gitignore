@@ -1,0 +1,15 @@
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+*.wav
+*.mp3
+*.flac
+*.m4a
+models/
+data/
+__pycache__/
+.venv/
+*.log

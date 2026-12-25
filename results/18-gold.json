@@ -1,0 +1,303 @@
+{
+ "sr": 16000,
+ "method": "Sources (read-only borrow):",
+ "sources": {
+  "zh": "~/workspace/tstt-bench/sensevoice/test_wavs/zh.wav",
+  "en": "~/workspace/tstt-bench/sensevoice/test_wavs/en.wav",
+  "clip30": "~/workspace/tstt-bench/clip30.wav",
+  "L121": "~/workspace/tmp/ood/wav/121-127105-0000_noise0.wav",
+  "L1221": "~/workspace/tmp/ood/wav/1221-135766-0014_noise0.wav",
+  "L1320": "~/workspace/tmp/ood/wav/1320-122617-0005_noise0.wav",
+  "L1580": "~/workspace/tmp/ood/wav/1580-141083-0033_noise0.wav",
+  "L1089": "~/workspace/tmp/ood/wav/1089-134686-0004_noise0.wav",
+  "L1995": "~/workspace/tmp/ood/wav/1995-1837-0010_noise0.wav",
+  "L237": "~/workspace/tmp/ood/wav/237-134500-0029_noise0.wav"
+ },
+ "cases": [
+  {
+   "case": "01_single_zh",
+   "wav": "/home/hatch/workspace/dots18-work/audio/01_single_zh.wav",
+   "duration_s": 5.78,
+   "n_speakers_gold": 1,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "zh",
+     "start_s": 0.3,
+     "end_s": 5.48
+    }
+   ]
+  },
+  {
+   "case": "02_single_en",
+   "wav": "/home/hatch/workspace/dots18-work/audio/02_single_en.wav",
+   "duration_s": 8.6,
+   "n_speakers_gold": 1,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 8.3
+    }
+   ]
+  },
+  {
+   "case": "03_duo_turn_en",
+   "wav": "/home/hatch/workspace/dots18-work/audio/03_duo_turn_en.wav",
+   "duration_s": 14.35,
+   "n_speakers_gold": 2,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 4.3
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 4.7,
+     "end_s": 8.7
+    },
+    {
+     "speaker": "L121",
+     "start_s": 9.1,
+     "end_s": 13.1
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 13.5,
+     "end_s": 14.05
+    }
+   ]
+  },
+  {
+   "case": "04_duo_overlap",
+   "wav": "/home/hatch/workspace/dots18-work/audio/04_duo_overlap.wav",
+   "duration_s": 13.675,
+   "n_speakers_gold": 2,
+   "overlap_s": 2.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 6.3
+    },
+    {
+     "speaker": "L1580",
+     "start_s": 4.3,
+     "end_s": 9.3
+    },
+    {
+     "speaker": "L121",
+     "start_s": 9.7,
+     "end_s": 13.375
+    }
+   ]
+  },
+  {
+   "case": "05_quad_turn",
+   "wav": "/home/hatch/workspace/dots18-work/audio/05_quad_turn.wav",
+   "duration_s": 21.6,
+   "n_speakers_gold": 4,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 4.3
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 4.7,
+     "end_s": 8.7
+    },
+    {
+     "speaker": "L1320",
+     "start_s": 9.1,
+     "end_s": 13.5
+    },
+    {
+     "speaker": "L1580",
+     "start_s": 13.9,
+     "end_s": 17.9
+    },
+    {
+     "speaker": "L121",
+     "start_s": 18.3,
+     "end_s": 21.3
+    }
+   ]
+  },
+  {
+   "case": "06_interject_short",
+   "wav": "/home/hatch/workspace/dots18-work/audio/06_interject_short.wav",
+   "duration_s": 12.9,
+   "n_speakers_gold": 2,
+   "overlap_s": 0.9,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "clip30",
+     "start_s": 0.3,
+     "end_s": 7.3
+    },
+    {
+     "speaker": "L237",
+     "start_s": 6.4,
+     "end_s": 7.3
+    },
+    {
+     "speaker": "clip30",
+     "start_s": 7.6,
+     "end_s": 12.6
+    }
+   ]
+  },
+  {
+   "case": "07_long_silence",
+   "wav": "/home/hatch/workspace/dots18-work/audio/07_long_silence.wav",
+   "duration_s": 27.6,
+   "n_speakers_gold": 2,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 4.3
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 12.3,
+     "end_s": 16.3
+    },
+    {
+     "speaker": "L121",
+     "start_s": 24.3,
+     "end_s": 27.3
+    }
+   ]
+  },
+  {
+   "case": "08_count_grows",
+   "wav": "/home/hatch/workspace/dots18-work/audio/08_count_grows.wav",
+   "duration_s": 22.55,
+   "n_speakers_gold": 4,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 4.3
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 4.7,
+     "end_s": 8.7
+    },
+    {
+     "speaker": "L121",
+     "start_s": 9.1,
+     "end_s": 12.1
+    },
+    {
+     "speaker": "L1320",
+     "start_s": 12.5,
+     "end_s": 16.9
+    },
+    {
+     "speaker": "L1580",
+     "start_s": 17.3,
+     "end_s": 21.3
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 21.7,
+     "end_s": 22.25
+    }
+   ]
+  },
+  {
+   "case": "09_zh_en_alternate",
+   "wav": "/home/hatch/workspace/dots18-work/audio/09_zh_en_alternate.wav",
+   "duration_s": 16.98,
+   "n_speakers_gold": 2,
+   "overlap_s": 0.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "zh",
+     "start_s": 0.3,
+     "end_s": 5.48
+    },
+    {
+     "speaker": "L121",
+     "start_s": 5.88,
+     "end_s": 9.88
+    },
+    {
+     "speaker": "zh",
+     "start_s": 10.28,
+     "end_s": 13.28
+    },
+    {
+     "speaker": "L121",
+     "start_s": 13.68,
+     "end_s": 16.68
+    }
+   ]
+  },
+  {
+   "case": "10_zh_en_overlap",
+   "wav": "/home/hatch/workspace/dots18-work/audio/10_zh_en_overlap.wav",
+   "duration_s": 8.28,
+   "n_speakers_gold": 2,
+   "overlap_s": 1.5,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "zh",
+     "start_s": 0.3,
+     "end_s": 5.48
+    },
+    {
+     "speaker": "L1580",
+     "start_s": 3.98,
+     "end_s": 7.98
+    }
+   ]
+  },
+  {
+   "case": "11_triple_overlap",
+   "wav": "/home/hatch/workspace/dots18-work/audio/11_triple_overlap.wav",
+   "duration_s": 11.0,
+   "n_speakers_gold": 3,
+   "overlap_s": 3.0,
+   "mix_scale": 1.0,
+   "gold": [
+    {
+     "speaker": "L121",
+     "start_s": 0.3,
+     "end_s": 5.3
+    },
+    {
+     "speaker": "L1221",
+     "start_s": 3.8,
+     "end_s": 7.8
+    },
+    {
+     "speaker": "L1320",
+     "start_s": 6.3,
+     "end_s": 10.7
+    }
+   ]
+  }
+ ]
+}
